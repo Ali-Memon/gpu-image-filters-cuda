@@ -1,0 +1,14 @@
+# Binaries
+image_filters
+a.out
+
+# CUDA intermediate files
+*.o
+*.ptx
+*.cubin
+
+# Nsight / profiling
+*.ncu-rep
+
+# OS junk
+.DS_Store
